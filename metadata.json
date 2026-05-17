@@ -1,0 +1,8 @@
+{
+  "name": "Game Tower",
+  "description": "A modern video game retail store landing page for Game Tower in San Fernando, CA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
